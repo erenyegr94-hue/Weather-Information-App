@@ -135,12 +135,7 @@ This project is open-source and available under the MIT License.
 - Thanks to [OpenWeatherMap](https://home.openweathermap.org/api_keys) for providing the weather API that powers this app.
 - Thanks to all contributors who improve this project and make it better!
 
-## Contact
 
-For any questions or collaboration inquiries, you can reach out via:
-
-- GitHub: [@tbhvishal](https://github.com/tbhvishal)
-- Email: [vishal95844@gmail.com](mailto:vishal95844@gmail.com)
 
 
 Let's make weather info easily accessible to everyone! 🌤️
